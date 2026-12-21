@@ -49,6 +49,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/playlist.m3u
 #EXTINF:-1 tvg-logo="https://www.keralatv.in/media/2018/11/Asianet-HD-channel-high-clarity-logo.png" group-title="Entertainment",ASIANET HD
 http://pro.most8knew.com:80/play/live.php?mac=00:1A:79:F1:B5:CC&stream=443058&extension=ts&play_token=Dy2nzZtJaq
 #EXTINF:-1 tvg-id="" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" group-title="Entertainment",ASIANET CINEMA
+https://b-tr1.planetcast.in/asianet/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" group-title="Entertainment",ASIANET CINEMA mpd
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 #KODIPROP:inputstream.adaptive.http-referrer=https://bhoomtv.org/
 #KODIPROP:inputstream=inputstream.adaptive
